@@ -83,13 +83,12 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | application run-through closed |  |
+| 02 | Invalid unit | choice = 55 | Error Message | An Error Message Appeared | ok |
+| 03 | Invalid number | choice = "miles" | Error Message | application run-through closed | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Restart the step where an invalid input was entered
+2. Add a web app
+3. An error message should appear when an invalid input is entered
+4. Add more units of measurement to convert to and from
