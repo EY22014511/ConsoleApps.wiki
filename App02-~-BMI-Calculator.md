@@ -87,4 +87,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Add a web app
-2.An error message should appear when an invalid input is entered
+2. An error message should appear when an invalid input is entered
