@@ -41,6 +41,22 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test3.png)
 
 ![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test4.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test5.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test6.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test7.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test8.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test9.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test10.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test11.png)
+
+![Screen Shot](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App01/Test12.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
@@ -53,16 +69,16 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
+| 06 | Miles to Metres | miles = 2.0 | 3218.68 | 3218.68 | ok |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
+| 08 | Metres to Miles | metres = 3218.68 | 2.0 | 2 | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
