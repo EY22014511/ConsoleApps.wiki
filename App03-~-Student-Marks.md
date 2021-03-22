@@ -24,7 +24,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Class Diagram](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App03/UML%20Class%20Diagram.png)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+![Screenshots](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App03/1.png)
+![Screenshots](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App03/2.png)
+![Screenshots](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App03/3.png)
+![Screenshots](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App03/4.png)
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
