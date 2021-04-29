@@ -23,7 +23,7 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
-![Use Case Diagram]()
+![Use Case Diagram](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App04/Use%20Case%20Diagram.png)
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App04/Class%20Diagram.png)
 ## Testing (18 marks)
