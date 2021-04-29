@@ -25,7 +25,7 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Use Case Diagram]()
 ### UML: Class Diagram (14 marks)
-![Class Diagram]()
+![Class Diagram](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App04/Class%20Diagram.png)
 ## Testing (18 marks)
 ![Test1](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App04/Test1.png)
 ![Test2](https://github.com/EY22014511/ConsoleApps/blob/master/ConsoleAppProject/App04/Test2.png)
